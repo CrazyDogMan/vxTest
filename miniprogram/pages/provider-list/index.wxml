@@ -1,0 +1,26 @@
+<view class="page">
+  <scroll-view class="category-scroll" scroll-x="true" show-scrollbar="false">
+    <view class="category-list">
+      <text wx:for="{{categories}}" wx:key="id" class="filter-chip {{category === item.id ? 'filter-chip-active' : ''}}" data-category="{{item.id}}" bindtap="onCategoryTap">{{item.label}}</text>
+    </view>
+  </scroll-view>
+
+  <view class="sort-bar">
+    <text class="sort-item {{sortBy === 'default' ? 'sort-active' : ''}}" data-sort="default" bindtap="onSortTap">综合</text>
+    <text class="sort-item {{sortBy === 'price' ? 'sort-active' : ''}}" data-sort="price" bindtap="onSortTap">价格优先</text>
+    <text class="sort-item {{sortBy === 'rating' ? 'sort-active' : ''}}" data-sort="rating" bindtap="onSortTap">评分优先</text>
+  </view>
+
+  <view class="distance-bar">
+    <text class="distance-label">模拟距离</text>
+    <text wx:for="{{distanceOptions}}" wx:key="value" class="distance-option {{maxDistance === item.value ? 'distance-active' : ''}}" data-distance="{{item.value}}" bindtap="onDistanceTap">{{item.label}}</text>
+  </view>
+
+  <view wx:if="{{providers.length}}" class="provider-list">
+    <provider-card wx:for="{{providers}}" wx:key="_id" provider="{{item}}" bind:tap="onProviderTap" />
+  </view>
+  <view wx:else class="empty-state">
+    <text class="empty-title">暂时没有匹配的服务者</text>
+    <text>试试放宽服务类型或距离条件。</text>
+  </view>
+</view>

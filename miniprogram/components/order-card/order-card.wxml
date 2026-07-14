@@ -1,0 +1,12 @@
+<view class="order-card" bindtap="handleTap">
+  <view class="header">
+    <text>{{order.providerName}}</text>
+    <text class="status">{{order.statusLabel}}</text>
+  </view>
+  <view class="service-name">{{order.serviceName}}</view>
+  <view class="meta">{{order.petName}} · {{order.appointmentTime}}</view>
+  <view class="footer">
+    <text>订单编号：{{order._id}}</text>
+    <text class="amount">¥{{order.amount}}</text>
+  </view>
+</view>

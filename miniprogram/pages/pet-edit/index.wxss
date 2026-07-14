@@ -1,0 +1,13 @@
+.page { min-height: 100vh; padding: 28rpx 32rpx 48rpx; }
+.section { padding: 26rpx; margin-bottom: 18rpx; border-radius: 22rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.label { display: block; margin-bottom: 16rpx; color: #63564f; font-size: 27rpx; font-weight: 600; }
+.input { height: 70rpx; padding: 0 16rpx; border: 1rpx solid #eaded4; border-radius: 12rpx; font-size: 27rpx; }
+.row-section { display: flex; align-items: center; justify-content: space-between; }
+.row-section .label { margin-bottom: 0; }
+.picker-value { color: #a55218; font-size: 27rpx; }
+.gender-list { display: flex; gap: 14rpx; }
+.gender { padding: 12rpx 28rpx; border: 1rpx solid #eaded4; border-radius: 30rpx; color: #725f53; }
+.gender-active { border-color: #e8873e; background: #fff1df; color: #a55218; }
+.field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22rpx; }
+.remark { width: auto; min-height: 150rpx; padding: 16rpx; border: 1rpx solid #eaded4; border-radius: 12rpx; font-size: 27rpx; }
+.save-button { margin-top: 18rpx; border-radius: 44rpx; background: #d97716; color: #fff; font-size: 29rpx; }

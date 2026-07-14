@@ -1,0 +1,14 @@
+<view class="page">
+  <view wx:if="{{addresses.length}}">
+    <view wx:for="{{addresses}}" wx:key="_id" class="address-card" data-address-id="{{item._id}}" bindtap="onEditAddress">
+      <view class="card-header"><text>{{item.name}} {{item.phone}}</text><text wx:if="{{item.isDefault}}" class="default-tag">默认</text></view>
+      <text class="address-text">{{item.fullAddress}}</text>
+      <view class="actions">
+        <text wx:if="{{!item.isDefault}}" class="action" data-address-id="{{item._id}}" catchtap="onSetDefault">设为默认</text>
+        <text class="action delete" data-address-id="{{item._id}}" catchtap="onDeleteAddress">删除</text>
+      </view>
+    </view>
+  </view>
+  <view wx:else class="empty-state">还没有服务地址，先添加一个吧。</view>
+  <button class="add-button" bindtap="onAddAddress">添加地址</button>
+</view>

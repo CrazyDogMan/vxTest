@@ -1,0 +1,33 @@
+.provider-card {
+  display: flex;
+  padding: 28rpx;
+  margin-bottom: 20rpx;
+  border-radius: 24rpx;
+  background: #ffffff;
+  box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, 0.07);
+}
+
+.avatar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 92rpx;
+  height: 92rpx;
+  margin-right: 20rpx;
+  border-radius: 50%;
+  background: #ffd8aa;
+  color: #8a4b1f;
+  font-size: 34rpx;
+  font-weight: 600;
+}
+
+.content { flex: 1; min-width: 0; }
+.header, .footer { display: flex; align-items: center; justify-content: space-between; }
+.name { font-size: 32rpx; font-weight: 600; }
+.rating { color: #d97716; font-size: 25rpx; }
+.meta { margin-top: 8rpx; color: #8d8179; font-size: 23rpx; }
+.tags { display: flex; flex-wrap: wrap; gap: 8rpx; margin-top: 14rpx; }
+.tag { padding: 5rpx 10rpx; border-radius: 8rpx; background: #fff4e5; color: #a35d20; font-size: 21rpx; }
+.footer { margin-top: 16rpx; color: #63564f; font-size: 24rpx; }
+.price { color: #df6a22; font-size: 28rpx; font-weight: 600; }

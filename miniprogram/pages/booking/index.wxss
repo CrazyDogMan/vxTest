@@ -1,0 +1,22 @@
+.page { padding: 28rpx 32rpx 160rpx; }
+.provider-summary, .section { padding: 28rpx; border-radius: 24rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.provider-summary { display: flex; align-items: center; }
+.avatar { display: flex; align-items: center; justify-content: center; width: 88rpx; height: 88rpx; margin-right: 18rpx; border-radius: 50%; background: #ffd8aa; color: #8a4b1f; font-size: 32rpx; font-weight: 600; }
+.provider-name { display: block; font-size: 32rpx; font-weight: 650; }
+.provider-meta { display: block; margin-top: 8rpx; color: #8d8179; font-size: 23rpx; }
+.section { margin-top: 20rpx; }
+.section-title { display: block; margin-bottom: 18rpx; font-size: 29rpx; font-weight: 650; }
+.option-list { display: flex; flex-wrap: wrap; gap: 14rpx; }
+.option { padding: 14rpx 18rpx; border: 1rpx solid #eaded4; border-radius: 12rpx; color: #725f53; font-size: 24rpx; }
+.option-active, .select-row-active { border-color: #e8873e; background: #fff1df; color: #a55218; }
+.select-row { display: flex; align-items: center; justify-content: space-between; padding: 20rpx 16rpx; margin-top: 12rpx; border: 1rpx solid #eee4da; border-radius: 14rpx; color: #63564f; }
+.select-row:first-of-type { margin-top: 0; }
+.address-text { display: block; margin-top: 8rpx; color: #8d8179; font-size: 22rpx; line-height: 1.45; }
+.check { color: #d66a20; font-size: 30rpx; font-weight: 700; }
+.text-input { height: 72rpx; padding: 0 18rpx; border: 1rpx solid #eaded4; border-radius: 12rpx; font-size: 27rpx; }
+.remark-title { margin-top: 24rpx; }
+.remark-input { width: auto; min-height: 130rpx; padding: 16rpx; border: 1rpx solid #eaded4; border-radius: 12rpx; font-size: 27rpx; }
+.submit-area { position: fixed; right: 32rpx; bottom: 30rpx; left: 32rpx; }
+.success-tip { display: block; margin-bottom: 12rpx; color: #a55218; text-align: center; font-size: 23rpx; }
+.submit-button { border-radius: 48rpx; background: #d97716; color: #fff; font-size: 30rpx; }
+.not-found { padding-top: 200rpx; color: #8d8179; text-align: center; }

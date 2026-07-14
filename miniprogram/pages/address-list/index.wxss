@@ -1,0 +1,10 @@
+.page { min-height: 100vh; padding: 28rpx 32rpx 140rpx; }
+.address-card { padding: 26rpx; margin-bottom: 18rpx; border-radius: 22rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.card-header { display: flex; align-items: center; gap: 12rpx; font-size: 29rpx; font-weight: 600; }
+.default-tag { padding: 4rpx 10rpx; border-radius: 8rpx; background: #fff0df; color: #a55218; font-size: 20rpx; }
+.address-text { display: block; margin-top: 12rpx; color: #726258; font-size: 25rpx; line-height: 1.5; }
+.actions { display: flex; justify-content: flex-end; gap: 26rpx; margin-top: 22rpx; }
+.action { color: #a55218; font-size: 24rpx; }
+.delete { color: #a58e7a; }
+.empty-state { padding-top: 180rpx; color: #9a8b80; text-align: center; }
+.add-button { position: fixed; right: 32rpx; bottom: 32rpx; left: 32rpx; border-radius: 44rpx; background: #d97716; color: #fff; font-size: 29rpx; }

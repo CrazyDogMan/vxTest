@@ -1,0 +1,47 @@
+<view wx:if="{{order}}" class="page">
+  <view class="order-summary">
+    <text class="service-name">{{order.serviceName}}</text>
+    <text class="order-meta">{{order.providerName}} · {{order.petName}} · {{order.appointmentTime}}</text>
+  </view>
+
+  <view wx:if="{{!submitted}}">
+    <view class="section">
+      <text class="section-title">服务评分</text>
+      <view class="star-row">
+        <text wx:for="{{stars}}" wx:key="*this" class="star {{rating >= item ? 'star-active' : ''}}" data-rating="{{item}}" bindtap="onStarTap">★</text>
+      </view>
+    </view>
+
+    <view class="section">
+      <text class="section-title">服务印象（选填）</text>
+      <view class="tag-list">
+        <text wx:for="{{reviewTags}}" wx:key="label" class="tag {{item.selected ? 'tag-active' : ''}}" data-tag="{{item.label}}" bindtap="onTagTap">{{item.label}}</text>
+      </view>
+    </view>
+
+    <view class="section">
+      <text class="section-title">评价内容</text>
+      <textarea class="content-input" value="{{content}}" maxlength="200" placeholder="说说这次服务怎么样吧" bindinput="onContentInput" />
+    </view>
+
+    <view class="section">
+      <text class="section-title">服务图片（最多 3 张）</text>
+      <view class="image-list">
+        <view wx:for="{{images}}" wx:key="*this" class="image-item">
+          <image src="{{item}}" mode="aspectFill" />
+          <text class="remove-image" data-index="{{index}}" bindtap="onRemoveImage">×</text>
+        </view>
+        <view wx:if="{{images.length < 3}}" class="add-image" bindtap="onChooseImages">＋<text>添加图片</text></view>
+      </view>
+    </view>
+
+    <button class="submit-button" bindtap="onSubmit">提交评价</button>
+  </view>
+
+  <view wx:else class="success-state">
+    <text class="success-title">感谢你的评价</text>
+    <text>订单已更新为已完成。</text>
+    <button class="return-button" bindtap="onReturnToOrder">返回订单详情</button>
+  </view>
+</view>
+<view wx:else class="not-found">订单不存在或已失效</view>

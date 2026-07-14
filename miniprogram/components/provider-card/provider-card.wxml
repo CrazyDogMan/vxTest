@@ -1,0 +1,17 @@
+<view class="provider-card" bindtap="handleTap">
+  <view class="avatar">{{provider.avatarText}}</view>
+  <view class="content">
+    <view class="header">
+      <text class="name">{{provider.name}}</text>
+      <text class="rating">★ {{provider.rating}}</text>
+    </view>
+    <view class="meta">{{provider.orderCount}} 单 · {{provider.serviceArea}} · {{provider.distance}}km</view>
+    <view class="tags">
+      <text wx:for="{{provider.tags}}" wx:key="*this" class="tag">{{item}}</text>
+    </view>
+    <view class="footer">
+      <text>{{provider.services[0].name}}</text>
+      <text class="price">¥{{provider.services[0].price}} 起</text>
+    </view>
+  </view>
+</view>

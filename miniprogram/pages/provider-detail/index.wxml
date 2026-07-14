@@ -1,0 +1,44 @@
+<view wx:if="{{provider}}" class="page">
+  <view class="profile-card">
+    <view class="avatar">{{provider.avatarText}}</view>
+    <view>
+      <view class="name-row"><text class="name">{{provider.name}}</text><text class="rating">★ {{provider.rating}}</text></view>
+      <text class="meta">{{provider.orderCount}} 单服务经验 · {{provider.serviceArea}} · {{provider.distance}}km</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">个人简介</text>
+    <text class="description">{{provider.description}}</text>
+    <view class="tags"><text wx:for="{{provider.tags}}" wx:key="*this" class="tag">{{item}}</text></view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">服务项目</text>
+    <view wx:for="{{provider.services}}" wx:key="_id" class="service-row {{selectedServiceId === item._id ? 'service-selected' : ''}}" data-service-id="{{item._id}}" bindtap="onServiceTap">
+      <view>
+        <text>{{item.name}}</text>
+        <text class="duration">约 {{item.duration}} 分钟</text>
+      </view>
+      <text class="price">¥{{item.price}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">可预约时间</text>
+    <view class="slot-list">
+      <text wx:for="{{provider.availableSlots}}" wx:key="_id" class="slot {{selectedSlotId === item._id ? 'slot-selected' : ''}}" data-slot-id="{{item._id}}" bindtap="onSlotTap">{{item.label}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">用户评价</text>
+    <view wx:for="{{provider.reviews}}" wx:key="_id" class="review">
+      <text class="rating">★ {{item.rating}}</text>
+      <text class="review-content">{{item.content}}</text>
+    </view>
+  </view>
+
+  <button class="booking-button" bindtap="onBookingTap">选择服务并预约</button>
+</view>
+<view wx:else class="not-found">服务者不存在或已下线</view>

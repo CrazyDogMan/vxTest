@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序测试与发布"
+  short_description: "覆盖真机调试、兼容验证、审核准备与微信公众平台发布"
+  default_prompt: "Use $wechat-miniprogram-test-release to test and release a WeChat Mini Program."

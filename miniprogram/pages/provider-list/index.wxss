@@ -1,0 +1,14 @@
+.page { min-height: 100vh; padding: 24rpx 32rpx 32rpx; }
+.category-scroll { white-space: nowrap; }
+.category-list { display: inline-flex; gap: 16rpx; padding-bottom: 22rpx; }
+.filter-chip, .distance-option { display: inline-block; padding: 12rpx 22rpx; border-radius: 30rpx; background: #fff; color: #725f53; font-size: 25rpx; }
+.filter-chip-active, .distance-active { background: #fff0df; color: #a55218; font-weight: 600; }
+.sort-bar { display: flex; justify-content: space-around; padding: 22rpx 0; border-top: 1rpx solid #f0e6dc; border-bottom: 1rpx solid #f0e6dc; }
+.sort-item { color: #86776d; font-size: 26rpx; }
+.sort-active { color: #c65d1c; font-weight: 600; }
+.distance-bar { display: flex; align-items: center; gap: 12rpx; padding: 22rpx 0; }
+.distance-label { margin-right: 4rpx; color: #9a8b80; font-size: 24rpx; }
+.distance-option { padding: 8rpx 16rpx; font-size: 23rpx; }
+.provider-list { padding-top: 6rpx; }
+.empty-state { display: flex; flex-direction: column; align-items: center; gap: 14rpx; padding: 130rpx 20rpx; color: #9a8b80; font-size: 25rpx; }
+.empty-title { color: #63564f; font-size: 30rpx; font-weight: 600; }

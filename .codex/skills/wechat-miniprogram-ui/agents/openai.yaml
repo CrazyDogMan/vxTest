@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序页面与组件"
+  short_description: "构建多端适配、可复用且性能良好的微信小程序页面与组件"
+  default_prompt: "Use $wechat-miniprogram-ui to build a WeChat Mini Program page or component."

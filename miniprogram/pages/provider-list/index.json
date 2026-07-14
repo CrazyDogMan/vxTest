@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "服务者列表",
+  "usingComponents": {
+    "provider-card": "/components/provider-card/provider-card"
+  }
+}

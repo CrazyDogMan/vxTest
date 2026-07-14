@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序云开发"
+  short_description: "配置云数据库、云函数、云存储与最小权限访问控制策略"
+  default_prompt: "Use $wechat-miniprogram-cloud to implement WeChat Cloud Development features."

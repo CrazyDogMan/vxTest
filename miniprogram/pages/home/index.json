@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "汪友约",
+  "usingComponents": {
+    "provider-card": "/components/provider-card/provider-card"
+  }
+}

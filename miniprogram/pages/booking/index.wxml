@@ -1,0 +1,53 @@
+<view wx:if="{{provider}}" class="page">
+  <view class="provider-summary">
+    <view class="avatar">{{provider.avatarText}}</view>
+    <view>
+      <text class="provider-name">预约 {{provider.name}}</text>
+      <text class="provider-meta">{{provider.serviceArea}} · {{provider.distance}}km</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">服务项目</text>
+    <view class="option-list">
+      <text wx:for="{{provider.services}}" wx:key="_id" class="option {{selectedServiceId === item._id ? 'option-active' : ''}}" data-service-id="{{item._id}}" bindtap="onServiceTap">{{item.name}} ¥{{item.price}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">预约时间</text>
+    <view class="option-list">
+      <text wx:for="{{provider.availableSlots}}" wx:key="_id" class="option {{selectedSlotId === item._id ? 'option-active' : ''}}" data-slot-id="{{item._id}}" bindtap="onSlotTap">{{item.label}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">选择宠物</text>
+    <view wx:for="{{pets}}" wx:key="_id" class="select-row {{selectedPetId === item._id ? 'select-row-active' : ''}}" data-pet-id="{{item._id}}" bindtap="onPetTap">
+      <text>{{item.name}} · {{item.breed}} · {{item.ageMonths}}个月</text>
+      <text wx:if="{{selectedPetId === item._id}}" class="check">✓</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">服务地址</text>
+    <view wx:for="{{addresses}}" wx:key="_id" class="select-row {{selectedAddressId === item._id ? 'select-row-active' : ''}}" data-address-id="{{item._id}}" bindtap="onAddressTap">
+      <view><text>{{item.name}} {{item.phone}}</text><text class="address-text">{{item.fullAddress}}</text></view>
+      <text wx:if="{{selectedAddressId === item._id}}" class="check">✓</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">联系方式</text>
+    <input class="text-input" type="number" maxlength="11" value="{{contact}}" placeholder="请输入手机号" bindinput="onContactInput" />
+    <text class="section-title remark-title">备注（选填）</text>
+    <textarea class="remark-input" value="{{remark}}" maxlength="100" placeholder="例如：出门时需要牵引绳" bindinput="onRemarkInput" />
+  </view>
+
+  <view class="submit-area">
+    <text wx:if="{{createdOrder}}" class="success-tip">已生成模拟订单，状态：待接单</text>
+    <button wx:if="{{createdOrder}}" class="submit-button" bindtap="onViewOrders">查看我的订单</button>
+    <button wx:else class="submit-button" bindtap="onSubmit">提交预约</button>
+  </view>
+</view>
+<view wx:else class="not-found">服务信息不存在，请返回重新选择。</view>

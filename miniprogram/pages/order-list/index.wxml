@@ -1,0 +1,9 @@
+<view class="page">
+  <view wx:if="{{orders.length}}">
+    <order-card wx:for="{{orders}}" wx:key="_id" order="{{item}}" bind:tap="onOrderTap" />
+  </view>
+  <view wx:else class="empty-state">
+    <text class="empty-title">还没有预约订单</text>
+    <text>挑选一位服务者，为毛孩子安排服务吧。</text>
+  </view>
+</view>

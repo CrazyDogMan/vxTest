@@ -1,0 +1,29 @@
+<view class="page">
+  <view class="hero">
+    <text class="hero-title">今天，也让毛孩子被好好照顾</text>
+    <text class="hero-subtitle">发现附近可靠的宠物服务者</text>
+  </view>
+
+  <view class="search-box">
+    <text class="search-icon">⌕</text>
+    <input value="{{keyword}}" placeholder="搜索遛狗、寄养、喂猫" bindinput="onSearchInput" />
+  </view>
+
+  <view class="section-title">服务分类</view>
+  <view class="category-list">
+    <view wx:for="{{categories}}" wx:key="id" class="category {{activeCategory === item.id ? 'category-active' : ''}}" data-category="{{item.id}}" bindtap="onCategoryTap">
+      <text class="category-icon">{{item.icon}}</text>
+      <text>{{item.label}}</text>
+    </view>
+  </view>
+
+  <view class="section-header">
+    <text class="section-title">推荐服务者</text>
+    <text class="filter-tip" bindtap="onViewAllTap">查看全部 ›</text>
+  </view>
+
+  <view wx:if="{{providers.length}}">
+    <provider-card wx:for="{{providers}}" wx:key="_id" provider="{{item}}" bind:tap="onProviderTap" />
+  </view>
+  <view wx:else class="empty-state">没有匹配的服务者，换个关键词试试吧。</view>
+</view>

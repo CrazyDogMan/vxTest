@@ -1,0 +1,33 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/provider-list/index",
+    "pages/provider-detail/index",
+    "pages/booking/index",
+    "pages/order-list/index",
+    "pages/order-detail/index",
+    "pages/review/index",
+    "pages/profile/index",
+    "pages/pet-list/index",
+    "pages/pet-edit/index",
+    "pages/address-list/index",
+    "pages/address-edit/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "汪友约",
+    "navigationBarBackgroundColor": "#FFF8F1",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFF8F1"
+  },
+  "sitemapLocation": "sitemap.json",
+  "tabBar": {
+    "color": "#8D8179",
+    "selectedColor": "#C65D1C",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页" },
+      { "pagePath": "pages/profile/index", "text": "我的" }
+    ]
+  }
+}

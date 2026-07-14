@@ -1,0 +1,12 @@
+.page { min-height: 100vh; padding: 32rpx; }
+.user-card, .menu-card { border-radius: 24rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.user-card { display: flex; align-items: center; padding: 32rpx; background: linear-gradient(135deg, #fff0dd, #fffaf2); }
+.avatar { display: flex; align-items: center; justify-content: center; width: 104rpx; height: 104rpx; margin-right: 22rpx; border-radius: 50%; background: #e58a42; color: #fff; font-size: 40rpx; font-weight: 700; }
+.nickname { display: block; font-size: 36rpx; font-weight: 700; }
+.subtitle { display: block; margin-top: 10rpx; color: #8d8179; font-size: 24rpx; }
+.menu-card { margin-top: 24rpx; padding: 0 28rpx; }
+.menu-row { display: flex; align-items: center; justify-content: space-between; padding: 26rpx 0; border-top: 1rpx solid #f1e8df; }
+.menu-row:first-child { border-top: 0; }
+.menu-label { display: block; font-size: 29rpx; font-weight: 600; }
+.menu-hint { display: block; margin-top: 7rpx; color: #9a8b80; font-size: 22rpx; }
+.arrow { color: #b09d90; font-size: 40rpx; }

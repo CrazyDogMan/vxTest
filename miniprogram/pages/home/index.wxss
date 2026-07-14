@@ -1,0 +1,16 @@
+.page { padding: 32rpx; }
+.hero { margin: 12rpx 0 28rpx; }
+.hero-title { display: block; font-size: 40rpx; font-weight: 700; letter-spacing: 1rpx; }
+.hero-subtitle { display: block; margin-top: 10rpx; color: #8d8179; font-size: 25rpx; }
+.search-box { display: flex; align-items: center; height: 84rpx; padding: 0 24rpx; border-radius: 20rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.search-icon { margin-right: 14rpx; color: #b27b4f; font-size: 34rpx; }
+.search-box input { flex: 1; font-size: 27rpx; }
+.section-title { display: block; margin: 40rpx 0 20rpx; font-size: 32rpx; font-weight: 650; }
+.category-list { display: flex; justify-content: space-between; }
+.category { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 142rpx; height: 142rpx; border: 2rpx solid transparent; border-radius: 24rpx; background: #fff; color: #6e5e54; font-size: 24rpx; }
+.category-active { border-color: #f2a65a; background: #fff1df; color: #a55218; }
+.category-icon { margin-bottom: 8rpx; font-size: 44rpx; }
+.section-header { display: flex; align-items: center; justify-content: space-between; }
+.section-header .section-title { margin-bottom: 20rpx; }
+.filter-tip { color: #a58e7a; font-size: 23rpx; }
+.empty-state { padding: 56rpx 20rpx; border-radius: 20rpx; background: #fff; color: #9b8c82; text-align: center; }
