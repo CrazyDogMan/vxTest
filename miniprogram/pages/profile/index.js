@@ -25,6 +25,7 @@ Page({
     const pageMap = {
       pets: '/pages/pet-list/index',
       orders: '/pages/order-list/index',
+      reviews: '/pages/review-list/index',
       addresses: '/pages/address-list/index'
     }
 

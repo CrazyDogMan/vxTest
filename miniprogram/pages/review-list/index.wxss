@@ -1,0 +1,12 @@
+.page { min-height: 100vh; padding: 28rpx 32rpx; }
+.review-card { margin-bottom: 20rpx; padding: 28rpx; border-radius: 24rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(91, 61, 38, .06); }
+.card-header { display: flex; align-items: center; justify-content: space-between; }
+.provider-name { font-size: 30rpx; font-weight: 650; }
+.rating { color: #df6a22; font-size: 26rpx; }
+.service-meta { display: block; margin-top: 10rpx; color: #8d8179; font-size: 23rpx; }
+.content { display: block; margin-top: 18rpx; color: #63564f; line-height: 1.65; }
+.tag-list, .image-list { display: flex; flex-wrap: wrap; gap: 12rpx; margin-top: 18rpx; }
+.tag { padding: 7rpx 14rpx; border-radius: 10rpx; background: #fff4e5; color: #a35d20; font-size: 22rpx; }
+.image-list image { width: 150rpx; height: 150rpx; border-radius: 12rpx; }
+.empty-state { display: flex; flex-direction: column; align-items: center; gap: 14rpx; padding: 180rpx 20rpx; color: #9a8b80; font-size: 25rpx; text-align: center; }
+.empty-title { color: #63564f; font-size: 30rpx; font-weight: 600; }

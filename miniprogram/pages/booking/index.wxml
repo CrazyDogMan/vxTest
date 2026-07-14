@@ -47,7 +47,7 @@
   <view class="submit-area">
     <text wx:if="{{createdOrder}}" class="success-tip">已生成模拟订单，状态：待接单</text>
     <button wx:if="{{createdOrder}}" class="submit-button" bindtap="onViewOrders">查看我的订单</button>
-    <button wx:else class="submit-button" bindtap="onSubmit">提交预约</button>
+    <button wx:else class="submit-button" loading="{{submitting}}" disabled="{{submitting}}" bindtap="onSubmit">{{submitting ? '正在提交' : '提交预约'}}</button>
   </view>
 </view>
 <view wx:else class="not-found">服务信息不存在，请返回重新选择。</view>

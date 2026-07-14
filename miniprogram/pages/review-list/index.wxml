@@ -1,0 +1,22 @@
+<view class="page">
+  <view wx:if="{{reviews.length}}">
+    <view wx:for="{{reviews}}" wx:key="_id" class="review-card">
+      <view class="card-header">
+        <text class="provider-name">{{item.providerName}}</text>
+        <text class="rating">★ {{item.rating}}</text>
+      </view>
+      <text class="service-meta">{{item.serviceName}} · {{item.appointmentTime}}</text>
+      <text class="content">{{item.content}}</text>
+      <view wx:if="{{item.tags.length}}" class="tag-list">
+        <text wx:for="{{item.tags}}" wx:key="*this" class="tag">{{item}}</text>
+      </view>
+      <view wx:if="{{item.images.length}}" class="image-list">
+        <image wx:for="{{item.images}}" wx:key="*this" src="{{item}}" mode="aspectFill" />
+      </view>
+    </view>
+  </view>
+  <view wx:else class="empty-state">
+    <text class="empty-title">还没有提交过评价</text>
+    <text>服务完成后，可以在订单详情中评价。</text>
+  </view>
+</view>

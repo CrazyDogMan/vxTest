@@ -24,6 +24,9 @@ function createReview({ order, userId, rating, content, tags, images }) {
     orderId: order._id,
     userId,
     providerId: order.providerId,
+    providerName: order.providerName,
+    serviceName: order.serviceName,
+    appointmentTime: order.appointmentTime,
     rating,
     content: normalizedContent,
     tags,
@@ -37,10 +40,19 @@ function createReview({ order, userId, rating, content, tags, images }) {
 }
 
 function getReviewsByUserId(userId) {
-  return storageService.getCollection('reviews').filter((review) => review.userId === userId)
+  return storageService.getCollection('reviews')
+    .filter((review) => review.userId === userId)
+    .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+}
+
+function getReviewsByProviderId(providerId) {
+  return storageService.getCollection('reviews')
+    .filter((review) => review.providerId === providerId)
+    .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
 }
 
 module.exports = {
   createReview,
-  getReviewsByUserId
+  getReviewsByUserId,
+  getReviewsByProviderId
 }

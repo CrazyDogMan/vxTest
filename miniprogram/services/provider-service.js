@@ -1,4 +1,5 @@
 const { providers } = require('../mock/providers')
+const reviewService = require('./review-service')
 
 function getProviderList({ category = 'all', keyword = '', sortBy = 'default', maxDistance = 'all' } = {}) {
   const normalizedKeyword = keyword.trim().toLowerCase()
@@ -40,7 +41,15 @@ function getRecommendedProviders(options) {
 }
 
 function getProviderById(providerId) {
-  return providers.find((provider) => provider._id === providerId) || null
+  const provider = providers.find((item) => item._id === providerId)
+  if (!provider) {
+    return null
+  }
+
+  return {
+    ...provider,
+    reviews: [...reviewService.getReviewsByProviderId(providerId), ...provider.reviews]
+  }
 }
 
 module.exports = {

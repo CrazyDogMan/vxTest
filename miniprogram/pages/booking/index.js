@@ -15,7 +15,8 @@ Page({
     selectedAddressId: '',
     contact: '',
     remark: '',
-    createdOrder: null
+    createdOrder: null,
+    submitting: false
   },
 
   onLoad(options) {
@@ -62,6 +63,10 @@ Page({
   },
 
   onSubmit() {
+    if (this.data.submitting || this.data.createdOrder) {
+      return
+    }
+
     const { provider, selectedServiceId, selectedSlotId, selectedPetId, selectedAddressId, contact, remark } = this.data
     const user = userService.getCurrentUser()
     const service = provider && provider.services.find((item) => item._id === selectedServiceId)
@@ -79,19 +84,24 @@ Page({
       return
     }
 
-    const createdOrder = orderService.createOrder({
-      userId: user._id,
-      provider,
-      service,
-      pet,
-      slot,
-      address,
-      remark,
-      contact
-    })
+    this.setData({ submitting: true })
+    try {
+      const createdOrder = orderService.createOrder({
+        userId: user._id,
+        provider,
+        service,
+        pet,
+        slot,
+        address,
+        remark,
+        contact
+      })
 
-    this.setData({ createdOrder })
-    wx.showToast({ title: '预约已提交', icon: 'success' })
+      this.setData({ createdOrder })
+      wx.showToast({ title: '预约已提交', icon: 'success' })
+    } finally {
+      this.setData({ submitting: false })
+    }
   },
 
   onBackToDetail() {
